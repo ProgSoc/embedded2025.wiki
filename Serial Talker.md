@@ -1,7 +1,7 @@
 # Serial Talker Quest - Repeat After Me! 🎤
 
 ## Objective
-Become a serial communication wizard! Build a chatty program that loves what you say so much, it repeats everything 3 times with enthusiasm!
+Learn Serial Communication by building a chatty program that loves what you say so much it repeats everything 3 times with enthusiasm!
 
 ## Requirements
 - Set up your Arduino's voice (serial communication at 9600 baud)
