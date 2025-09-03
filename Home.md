@@ -5,9 +5,12 @@ Welcome to the embedded2025 wiki! Choose from any of the quests below. Make sure
 ## Easy
 * [Christmas Lights](https://github.com/ProgSoc/embedded2025/wiki/Christmas-Lights)
 * [AND Gate](https://github.com/ProgSoc/embedded2025/wiki/AND-gate)
+* [Serial Talker](https://github.com/ProgSoc/embedded2025/wiki/Serial-Talker)
 
 ## Medium
 * [Volume Knob](https://github.com/ProgSoc/embedded2025/wiki/Volume-Knob)
+* [Dimmable Light](https://github.com/ProgSoc/embedded2025/wiki/Dimmable-Light)
+* [Morse Code](https://github.com/ProgSoc/embedded2025/wiki/Morse)
 
 ## Hard
 Coming Next Week!
