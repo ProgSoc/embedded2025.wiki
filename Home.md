@@ -3,9 +3,11 @@ Welcome to the embedded2025 wiki! Choose from any of the quests below. Make sure
 # Quests
 
 ## Easy
-* [Christmas Lights](https://github.com/ProgSoc/embedded2025/wiki/Christmas-Lights)
-* [AND Gate](https://github.com/ProgSoc/embedded2025/wiki/AND-gate)
 * [Serial Talker](https://github.com/ProgSoc/embedded2025/wiki/Serial%20Talker)
+* [Christmas Lights](https://github.com/ProgSoc/embedded2025/wiki/Christmas-Lights)
+* [Debug Detective](https://github.com/ProgSoc/embedded2025/wiki/Debug-Detective)
+* [AND Gate](https://github.com/ProgSoc/embedded2025/wiki/AND-gate)
+
 
 ## Medium
 * [Volume Knob](https://github.com/ProgSoc/embedded2025/wiki/Volume-Knob)
