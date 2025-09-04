@@ -18,7 +18,7 @@ LED should be blinking!
 ```
 
 ## The Broken Code
-Someone left this "working" code, but the LED isn't blinking at all! There are **5 bugs** hiding in this code. Can you find and fix them all?
+Someone left this "working" code, but the LED isn't blinking at all! There are **4 bugs** hiding in this code. Can you find and fix them all?
 
 ```cpp
 int ledPin = 13;
