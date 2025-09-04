@@ -4,7 +4,7 @@
 Your lab partner wrote some code to make an LED blink every second, but it's not working! Put on your detective hat and find all the bugs to make it work properly.
 
 ## Requirements
-- Find and fix 5 bugs in the provided Arduino code
+- Find and fix 4 bugs in the provided Arduino code
 - Make an LED blink every second (1 second ON, 1 second OFF)
 - Use serial communication to display status messages
 - Learn common debugging techniques and Arduino syntax rules
