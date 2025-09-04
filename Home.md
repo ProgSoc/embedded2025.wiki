@@ -10,8 +10,8 @@ Welcome to the embedded2025 wiki! Choose from any of the quests below. Make sure
 
 
 ## Medium
-* [Volume Knob](https://github.com/ProgSoc/embedded2025/wiki/Volume-Knob)
 * [Dimmable Light](https://github.com/ProgSoc/embedded2025/wiki/Dimmable%20Light)
+* [Volume Knob](https://github.com/ProgSoc/embedded2025/wiki/Volume-Knob)
 * [Morse Code](https://github.com/ProgSoc/embedded2025/wiki/Morse)
 
 ## Hard
