@@ -9,14 +9,12 @@ Link to slides: https://docs.google.com/presentation/d/11ivLPTrnT2kiMIRKwFak18Da
 * [Serial Talker](https://github.com/ProgSoc/embedded2025/wiki/Serial%20Talker)
 * [Christmas Lights](https://github.com/ProgSoc/embedded2025/wiki/Christmas-Lights)
 * [AND Gate](https://github.com/ProgSoc/embedded2025/wiki/AND-gate)
-* [WiFi Scan](https://github.com/ProgSoc/embedded2025/wiki/WiFi-Scan)
-
+* [Mini Instrument](https://github.com/ProgSoc/embedded2025/wiki/Mini-Musical-Instrument)
 
 ## Medium
+* [WiFi Scan](https://github.com/ProgSoc/embedded2025/wiki/WiFi-Scan)
 * [Dimmable Light](https://github.com/ProgSoc/embedded2025/wiki/Dimmable%20Light)
 * [Volume Knob](https://github.com/ProgSoc/embedded2025/wiki/Volume-Knob)
 * [Morse Code](https://github.com/ProgSoc/embedded2025/wiki/Morse)
 
 ## Hard
-Coming Next Week!
-[text](Dimmable-Light.md)
