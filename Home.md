@@ -18,3 +18,5 @@ Link to slides: https://docs.google.com/presentation/d/11ivLPTrnT2kiMIRKwFak18Da
 * [Morse Code](https://github.com/ProgSoc/embedded2025/wiki/Morse)
 
 ## Hard
+* [WiFi Server](https://github.com/ProgSoc/embedded2025/wiki/WiFi-Server)
+* []
