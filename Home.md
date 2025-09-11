@@ -19,4 +19,5 @@ Link to slides: https://docs.google.com/presentation/d/11ivLPTrnT2kiMIRKwFak18Da
 
 ## Hard
 * [WiFi Server](https://github.com/ProgSoc/embedded2025/wiki/WiFi-Server)
-* []
+* [Distance Approximation through Wifi](https://github.com/ProgSoc/embedded2025/wiki/Distance-approximation-through-WiFi)
+* 
