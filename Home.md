@@ -9,6 +9,7 @@ Link to slides: https://docs.google.com/presentation/d/11ivLPTrnT2kiMIRKwFak18Da
 * [Serial Talker](https://github.com/ProgSoc/embedded2025/wiki/Serial%20Talker)
 * [Christmas Lights](https://github.com/ProgSoc/embedded2025/wiki/Christmas-Lights)
 * [AND Gate](https://github.com/ProgSoc/embedded2025/wiki/AND-gate)
+* [WiFi Scan](https://github.com/ProgSoc/embedded2025/wiki/WiFi-Scan)
 
 
 ## Medium
