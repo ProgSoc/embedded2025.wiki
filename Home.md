@@ -1,6 +1,6 @@
 Welcome to the embedded2025 wiki! Choose from any of the quests below. Make sure to post your finished (or even half-finished) projects on the Progsoc or Robosoc Discord! We love to see what you create.
 
-Link to slides: https://docs.google.com/presentation/d/11ivLPTrnT2kiMIRKwFak18DaRWFHWWiR/edit?usp=sharing&ouid=113746831584105733891&rtpof=true&sd=true 
+[Part 1 slides](https://docs.google.com/presentation/d/11ivLPTrnT2kiMIRKwFak18DaRWFHWWiR/edit?usp=sharing&ouid=113746831584105733891&rtpof=true&sd=true)
 
 # Quests
 
@@ -20,4 +20,4 @@ Link to slides: https://docs.google.com/presentation/d/11ivLPTrnT2kiMIRKwFak18Da
 ## Hard
 * [WiFi Server](https://github.com/ProgSoc/embedded2025/wiki/WiFi-Server)
 * [Distance Approximation through Wifi](https://github.com/ProgSoc/embedded2025/wiki/Distance-approximation-through-WiFi)
-* 
+* [Parking Sensor]()
