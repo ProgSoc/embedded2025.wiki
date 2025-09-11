@@ -20,4 +20,4 @@ Welcome to the embedded2025 wiki! Choose from any of the quests below. Make sure
 ## Hard
 * [WiFi Server](https://github.com/ProgSoc/embedded2025/wiki/WiFi-Server)
 * [Distance Approximation through Wifi](https://github.com/ProgSoc/embedded2025/wiki/Distance-approximation-through-WiFi)
-* [Parking Sensor]()
+* [Parking Sensor](https://github.com/ProgSoc/embedded2025/wiki/Parking-Sensor)
