@@ -22,3 +22,5 @@ void initWiFi() {
   Serial.println(WiFi.localIP());
 }
 ```
+
+remember to change ssid and password to your hotspot details.
